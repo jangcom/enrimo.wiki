@@ -2,6 +2,7 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
+<title></title>
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <link rev="made" href="mailto:" />
 </head>
@@ -25,7 +26,7 @@
 
 <h1 id="NAME">NAME</h1>
 
-<p>enrimo - Examine the influence of an enriched Mo isotope</p>
+<p>enrimo - Investigate the influence of an enriched Mo isotope</p>
 
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
@@ -37,7 +38,7 @@
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
 
-<pre><code>    This program generates datasets for investigating the influence of
+<pre><code>    This Perl program generates datasets for investigating the influence of
     an enriched Mo isotope on its associated Mo material, Mo element,
     and companion isotopes.
     The following quantities, as functions of the enrichment level of
