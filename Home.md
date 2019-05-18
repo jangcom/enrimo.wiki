@@ -169,7 +169,7 @@
 
 <h1 id="AUTHOR">AUTHOR</h1>
 
-<p>Jaewoong Jang &lt;jan9@korea.ac.kr&gt;</p>
+<p>Jaewoong Jang &lt;jangj@korea.ac.kr&gt;</p>
 
 <h1 id="COPYRIGHT">COPYRIGHT</h1>
 
